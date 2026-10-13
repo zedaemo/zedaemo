@@ -1,4 +1,4 @@
-## Hi there 👋
+## WIP thing I'm too lazy to do rn.
 
 <!--
 **zedaemo/zedaemo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
