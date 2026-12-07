@@ -1,16 +1,21 @@
-## WIP thing I'm too lazy to do rn.
+## <br><p align="center"> ZE / ZEDAEMO
+<br><p align="center"> <br><p align="center">![image](https://files.catbox.moe/liwfgv.webp)
 
-<!--
-**zedaemo/zedaemo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<br><p align="center"> I'VE GOT A GUNNNNN
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+</details>
+ <div align="center">
+<details>
+<summary>  &nbsp;&nbsp; <img src="https://wilardo.crd.co/assets/images/gallery04/e8b2c344.gif?v=f38baa4b" />&nbsp;&nbsp;    DNI </summary><br>
+proshippers, darkshippers, zoos, pedos / preds . .
+  racists, homophobes, ableists, sexists
+
+  If you break my boundaries you will be blocked.
+   <br><p align="center"> 
+      
+   FANDOM DNI: TFC, TCOAALL, Changed, Animal Hospital.
+</details>
