@@ -19,3 +19,7 @@ proshippers, darkshippers, zoos, pedos / preds . .
       
    FANDOM DNI: TFC, TCOAALL, Changed, Animal Hospital.
 </details>
+
+MY GREAT WONDERFUL BEAUTIFUL PARTNER !!! : [Red/Puzzles](https://github.com/prisonvision?tab=followers)
+
+MY COOL BEST FRIENDS !!! : [Citrus/Tye](https://github.com/TyePond) , [Astro/Reprieve](https://github.com/nnovalitee)
