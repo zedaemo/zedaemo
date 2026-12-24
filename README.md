@@ -17,7 +17,7 @@ proshippers, darkshippers, zoos, pedos / preds . .
   If you break my boundaries you will be blocked.
    <br><p align="center"> 
       
-   FANDOM DNI: TFC, TCOAALL, Changed, Animal Hospital.
+   FANDOM DNI: TFC, TCOAALL, Changed, Animal Hospital, Kaiju paradise.
 </details>
 
 MY GREAT WONDERFUL BEAUTIFUL PARTNER !!! : [Red/Puzzles](https://github.com/prisonvision)
